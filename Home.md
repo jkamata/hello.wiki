@@ -1,3 +1,3 @@
-Welcome to the hello wiki!~
-Hey!
+# Hey! Sorry to keep waitting.
+
 
